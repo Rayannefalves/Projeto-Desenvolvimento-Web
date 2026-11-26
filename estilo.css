@@ -1,0 +1,30 @@
+body {
+    background-color: beige;
+}
+
+nav {
+    background-color: bisque;
+}
+
+footer {
+    background-color: bisque;
+}
+
+#carossel .carousel-item img {
+    height: 450px;
+    object-fit: cover;
+}
+
+.card .card-img-top {
+    height: 260px;
+    object-fit: cover;
+}
+  
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+  
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}

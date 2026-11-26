@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Estante</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        
+        <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-lg sticky-top" aria-label="Principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Estante</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir ou fechar navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="catalogo.html">Catálogo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sugestao">Sugerir</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#duvidas">Dúvidas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato">Contato</a>
+                        </li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </nav>
+
+        <main>
+
+            <section id="carossel" class="container my-4">
+
+                <div id="carouselExampleIndicators" class="carousel slide rounded overflow-hidden">
+                    <div class="carousel-indicators">
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                      <div class="carousel-item active">
+                        <img src="img/fundo.jpg" class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="img/fundo.jpg" class="d-block w-100" alt="...">
+                      </div>
+                      <div class="carousel-item">
+                        <img src="img/fundo.jpg" class="d-block w-100" alt="...">
+                      </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                      <span class="visually-hidden">Próximo</span>
+                    </button>
+                  </div>
+
+            </section>
+
+            <section id="apresentacao" class="container my-5">
+              
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-8">
+                        <h1>Estante</h1>
+                        <p class="lead"> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                        <a href="catalogo.html" class="btn btn-primary">Ver catálogo</a>
+                        <a href="#contato" class="btn btn-outline-secondary">Falar com a gente</a>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- <section id="informacoes" class="container my-5">
+              <h2 class="mb-4">Informações práticas</h2>
+              <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                  <div class="col">
+                      <div class="card-info h-100">
+                          <div class="card-body">
+                              <h3 class="h5 card-title">Horário</h3>
+                              <p class="card-text mb-0">Segunda a sexta: 9h às 18h</p>
+                              <p class="card-text">Sábado: 9h às 13h</p>
+                          </div>
+                      </div>
+                  </div>
+                  <div class="col">
+                      <div class="card-info h-100">
+                          <div class="card-body">
+                              <h3 class="h5 card-title">Endereço</h3>
+                              <address class="card-text mb-0">
+                                  Rua Exemplo, 123, Centro<br>
+                                  Guaratinguetá, SP
+                              </address>
+                          </div>
+                      </div>
+                  </div>
+                  <div class="col">
+                      <div class="card-info h-100">
+                          <div class="card-body">
+                              <h3 class="h5 card-title">Atendimento</h3>
+                              <p class="card-text mb-0">Entregamos na cidade e região.</p>
+                              <p class="card-text">Pagamento: Pix, dinheiro e cartão.</p>
+                          </div>
+                      </div>
+                  </div>
+
+              </div>
+          </section> -->
+
+          <!-- <section id="sugestao" class="container my-5">
+            <div class="row justify-content">
+                <div class="col-lg-6">
+                    <h2>Sugira um livro</h2>
+                    <p>Não achou o que procurava? Conte qual livro você quer e a gente tenta conseguir.</p>
+        
+                    <form action="mailto:contato@estante.exemplo" method="post" enctype="text/plain">
+                        <div class="mb-3">
+                            <label for="sug-nome" class="form-label">Seu nome</label>
+                            <input type="text" id="sug-nome" name="nome" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="sug-livro" class="form-label">Livro ou autor</label>
+                            <input type="text" id="sug-livro" name="livro" class="form-control" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Enviar sugestão</button>
+                    </form>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- <section id="duvidas" class="container my-5">
+          <div class="row justify-content">
+              <div class="col-lg-8">
+                  <h2 class="mb-4">Dúvidas frequentes</h2>
+      
+                  <div class="accordion" id="accordionDuvidas">
+                      <div class="accordion-item">
+                          <h3 class="accordion-header">
+                              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#duvida1" aria-expanded="true" aria-controls="duvida1">
+                                  Vocês fazem encomenda?
+                              </button>
+                          </h3>
+                          <div id="duvida1" class="accordion-collapse collapse show" data-bs-parent="#accordionDuvidas">
+                              <div class="accordion-body">
+                                  Sim. Use o formulário de sugestão ou fale pelo WhatsApp.
+                              </div>
+                          </div>
+                      </div>
+      
+                      <div class="accordion-item">
+                          <h3 class="accordion-header">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#duvida2" aria-expanded="false" aria-controls="duvida2">
+                                  Aceitam troca de livros usados?
+                              </button>
+                          </h3>
+                          <div id="duvida2" class="accordion-collapse collapse" data-bs-parent="#accordionDuvidas">
+                              <div class="accordion-body">
+                                  Sim, avaliamos o estado do livro e damos crédito na loja.
+                              </div>
+                          </div>
+                      </div>
+      
+                      <div class="accordion-item">
+                          <h3 class="accordion-header">
+                              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#duvida3" aria-expanded="false" aria-controls="duvida3">
+                                  Qual o prazo de entrega?
+                              </button>
+                          </h3>
+                          <div id="duvida3" class="accordion-collapse collapse" data-bs-parent="#accordionDuvidas">
+                              <div class="accordion-body">
+                                  Na cidade, até 2 dias úteis. Para a região, combinamos pelo WhatsApp.
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+        </section> -->
+
+        </main>
+
+        <!-- <footer class="text-center">
+    
+          <section id="contato" class="container my-5">
+            <h2 class="mb-4">Contato</h2>
+        
+            <ul class="list-unstyled">
+                <li class="mb-2">
+                    <strong>WhatsApp:</strong>
+                    <a href="https://wa.me/5512999999999">(12) 99999-9999</a>
+                    <span class="text-muted">(clique para abrir a conversa)</span>
+                </li>
+                <li class="mb-2">
+                    <strong>E-mail:</strong>
+                    <a href="mailto:contato@estante.exemplo">contato@estante.exemplo</a>
+                </li>
+                <li class="mb-2">
+                    <strong>Instagram:</strong>
+                    <a href="#">@estante.livros</a>
+                </li>
+            </ul>
+          </section>
+
+            <!-- <div class="text-center text-dark p-3">
+                © 2026 Copyright:
+                <a class="text-dark" href="#">...</a>
+            </div> -->
+
+        </footer> -->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="app.js"></script>
+
+    </body>
+</html>
