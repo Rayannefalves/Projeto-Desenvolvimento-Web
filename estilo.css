@@ -1,14 +1,19 @@
 body {
-    background-color: beige;
+    background-color: #fdfbec;
+    color: #4f6b2a;
 }
 
 nav {
-    background-color: bisque;
+    background-color: #c8d89c;
 }
 
-#carossel .carousel-item img {
+/* #carrossel .carousel-item img {
     height: 450px;
     object-fit: cover;
+} */
+
+.como-funciona-img {
+    max-width: 380px;
 }
 
 .card .card-img-top {
@@ -26,9 +31,79 @@ nav {
 }
 
 .rodape-contato {
-    background-color: bisque;
+    background-color: #deebb8ea;
 }
   
-  .rodape-copy {
-    background-color: #e8c9a0;
+.rodape-copy {
+    background-color: #c8d89c;
+}
+
+.btn-primary,
+.btn-outline-secondary {
+    background-color: #fdfbec;
+    color: #4f6b2a;
+    border: 2px solid #4f6b2a;
+}
+
+.btn-primary:hover,
+.btn-outline-secondary:hover {
+    background-color: #4f6b2a;
+    color: #fdfbec;
+    border-color: #4f6b2a;
+}
+
+.navbar-brand,
+.nav-link {
+    color: #4f6b2a;
+}
+
+.nav-link:hover {
+    background-color: #fdfbec;
+    border-radius: 0.6rem;
+    color: #4f6b2a;
+}
+
+.accordion-item {
+    background-color: #fdfbec;
+    border: 1px solid #c8d89c;
+}
+
+.accordion-button {
+    background-color: #fdfbec;
+    color: #4f6b2a;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #c8d89c;
+    color: #4f6b2a;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    border-color: #4f6b2a;
+    box-shadow: 0 0 0 0.25rem rgba(79, 107, 42, 0.25);
+}
+
+.accordion-body {
+    background-color: #fdfbec;
+    color: #4f6b2a;
+}
+
+.accordion-button:not(.collapsed)::after {
+    filter: grayscale(1) brightness(0.4);
+}
+
+.bloco {
+    background-color: rgba(255, 255, 255, 0.55);
+    border: 1px solid rgba(79, 107, 42, 0.25);
+    border-radius: 1rem;
+    padding: 1.5rem;
+}
+
+.bloco-verde {
+    background-color: rgba(200, 216, 156, 0.45);
+}
+
+footer a {
+    color: #4f6b2a;
 }
