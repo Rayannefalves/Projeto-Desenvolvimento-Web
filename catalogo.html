@@ -22,13 +22,13 @@
                 <div class="collapse navbar-collapse" id="menuPrincipal">
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
-                            <a class="nav-link" href="#catalogo">Catálogo</a>
+                            <a class="nav-link active" aria-current="page" href="catalogo.html">Catálogo</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#sugestao">Sugerir</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#duvidas">Dúvidas</a>
+                            <a class="nav-link" href="index.html#duvidas">Dúvidas</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#contato">Contato</a>
@@ -42,10 +42,11 @@
 
         <main>
 
-            <section id="catalogo" class="container my-5">
-                <h1 class="mb-4">Catálogo</h1>
+            <h1 class="container my-3">Catálogo</h1>
+            
+            <section id="catalogo" class="container my-4">
+                
                 <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
-                    
                     <div class="col">
                         <article class="card h-100">
                             <img src="img/fundo.jpg" class="card-img-top" alt="...">
@@ -142,13 +143,24 @@
 
         </main>
 
-        <footer class="text-center">
-    
-            <div class="text-center text-dark p-3">
-                © 2026 Copyright:
-                <a class="text-dark" href="#">...</a>
-            </div>
+        <footer id="contato" class="text-center text-dark">
 
+            <div class="rodape-contato py-3">
+                <div class="container">
+                    <h2 class="h5">Entre em contato:</h2>
+                    <a class="text-dark" href="https://www.instagram.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        @contato
+                    </a>
+                </div>
+            </div>
+        
+            <div class="rodape-copy py-2 small">
+                <div class="container">
+                    © 2026 Copyright: <a class="text-dark" href="#">...</a>
+                </div>
+            </div>
+        
         </footer>
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>

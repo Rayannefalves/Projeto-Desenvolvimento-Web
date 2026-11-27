@@ -6,10 +6,6 @@ nav {
     background-color: bisque;
 }
 
-footer {
-    background-color: bisque;
-}
-
 #carossel .carousel-item img {
     height: 450px;
     object-fit: cover;
@@ -27,4 +23,12 @@ footer {
 .card:hover {
     transform: translateY(-4px);
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.rodape-contato {
+    background-color: bisque;
+}
+  
+  .rodape-copy {
+    background-color: #e8c9a0;
 }
