@@ -13,6 +13,13 @@ nav {
     height: auto;
 }
 
+.info-item {
+    background-color: #fdfbec;
+    border: 1px solid #c8d89c;
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+}
+
 .card-img-top {
     width: 100%;
     height: auto;
